@@ -6,7 +6,7 @@ let socket = null;
 let isConnected = false;
 
 function initSocket() {
-  socket = io('http://localhost:5000', {
+  socket = io('https://transformers-hack.onrender.com', {
     transports: ['websocket', 'polling'],
     reconnection: true,
     reconnectionDelay: 1000,
